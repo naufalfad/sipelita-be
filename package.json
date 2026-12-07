@@ -9,6 +9,7 @@
     "db:push": "prisma db push",
     "db:studio": "prisma studio",
     "seed": "node prisma/seed.js",
+    "seed:archives": "node prisma/seed-archives.js",
     "db:reset": "prisma db push --force-reset && node prisma/seed.js"
   },
   "keywords": [
