@@ -1,0 +1,282 @@
+1. Tahun kajian	2025
+Nama kajian	Profil dan Potensi Kampung Tipuka Distrik Mimika Timur Tahun 2025
+Urusan	Pemberdayaan masyarakat dan desa
+OPD	Dinas Pemberdayaan Masyarakat Kampung dan Adat
+Lembaga kajian	Institut Pengembangan dan Pemberdayaan Masyarakat 2025
+
+2. Tahun kajian	2025
+Nama kajian	Profil dan Potensi Kampung Mimika Distrik Mimika Barat Tahun 2025
+Urusan	Pemberdayaan masyarakat dan desa
+OPD	Dinas Pemberdayaan Masyarakat Kampung dan Adat
+Lembaga kajian	Institut Pengembangan dan Pemberdayaan Masyarakat 2025
+
+3. Tahun kajian	2025
+Nama kajian	Profil dan Potensi Kampung Migiwia Distrik Mimika Barat Tahun 2025
+Urusan	Pemberdayaan masyarakat dan desa
+OPD	Dinas Pemberdayaan Masyarakat Kampung dan Adat
+Lembaga kajian	Institut Pengembangan dan Pemberdayaan Masyarakat 2025
+
+4. Tahun kajian	2025
+Nama kajian	Profil dan Potensi Kampung Kokonao Distrik Mimika Barat Tahun 2025
+Urusan	Pemberdayaan masyarakat dan desa
+OPD	Dinas Pemberdayaan Masyarakat Kampung dan Adat
+Lembaga kajian	Institut Pengembangan dan Pemberdayaan Masyarakat 2025
+
+5. Tahun kajian	2025
+Nama kajian	Profil dan Potensi Kampung Kiyura Distrik Mimika Barat Tahun 2025
+Urusan	Pemberdayaan masyarakat dan desa
+OPD	Dinas Pemberdayaan Masyarakat Kampung dan Adat
+Lembaga kajian	Institut Pengembangan dan Pemberdayaan Masyarakat 2025
+
+6. Tahun kajian	2025
+Nama kajian	Profil dan Potensi Kampung Kaugapa Distrik Mimika Timur Tahun 2025
+Urusan	Pemberdayaan masyarakat dan desa
+OPD	Dinas Pemberdayaan Masyarakat Kampung dan Adat
+Lembaga kajian	Institut Pengembangan dan Pemberdayaan Masyarakat 2025
+
+7. Tahun kajian	2025
+Nama kajian	Profil dan Potensi Kampung Hiripau Distrik Mimika Timur Tahun 2025
+Urusan	Pemberdayaan masyarakat dan desa
+OPD	Dinas Pemberdayaan Masyarakat Kampung dan Adat
+Lembaga kajian	Institut Pengembangan dan Pemberdayaan Masyarakat 2025
+
+8. Tahun kajian	2025
+Nama kajian	Profil dan Potensi Kampung Atapo Distrik Mimika Barat Tahun 2025
+Urusan	Pemberdayaan masyarakat dan desa
+OPD	Dinas Pemberdayaan Masyarakat Kampung dan Adat
+Lembaga kajian	Institut Pengembangan dan Pemberdayaan Masyarakat 2025
+
+9. Tahun kajian	2025
+Nama kajian	Profil dan Potensi Kampung Apuri Distrik Mimika Barat Tahun 2025
+Urusan	Pemberdayaan masyarakat dan desa
+OPD	Dinas Pemberdayaan Masyarakat Kampung dan Adat
+Lembaga kajian	Institut Pengembangan dan Pemberdayaan Masyarakat 2025
+
+10. Tahun kajian	2025
+Nama kajian	Profil dan Potensi Kampung Aparuka Distrik Mimika Barat Tahun 2025
+Urusan	Pekerjaan umum dan penataan ruang
+OPD	Dinas Pemberdayaan Masyarakat Kampung dan Adat
+Lembaga kajian	Institut Pengembangan dan Pemberdayaan Masyarakat 2025
+
+11. Tahun kajian	2025
+Nama kajian	Rencana Pembangunan Jangka Menengah Daerah (RPJMD) Kabupaten Mimika Tahun 2025-2029
+Urusan	Pekerjaan umum dan penataan ruang
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Fakultas Ilmu Administrasi Universitas Brawijaya 2025
+
+12. Tahun kajian	2025
+Nama kajian	Grand Desain Pembangunan Kependudukan Kabupaten Mimika 2025-2045
+Urusan	Kependudukan dan pencatatan sipil
+OPD	Dinas Pemberdayaan Perempuan, Perlindungan Anak, Pengendalian
+Lembaga kajian	Pusat Studi Kependukukan Univestias Cenderawasih
+
+13. Tahun kajian	2025
+Nama kajian	Invesment Project Ready To Offer Kopi
+Urusan	Penanaman modal
+OPD	Dinas Penanaman Modal dan Perijinan Terpadu Satu Pintu
+Lembaga kajian	Dinas Penanaman Modal dan Perijinan Terpatu Satu Pintu 2025
+
+14. Tahun kajian	2025
+Nama kajian	Penyusunan Masterplan Pengelolaan Persampahan Kabupaten Mimika
+Urusan	Lingkungan hidup
+OPD	Dinas Lingkungan Hidup
+Lembaga kajian	LPPM Universitas Kristen Indonesia Paulus (UKI PAULUS) Makassar 2025
+
+15. Tahun kajian	2025
+Nama kajian	Peta Jalan Sistem Pemerintahan Berbasis Elektronik
+Urusan	Komunikasi dan informatika
+OPD	Dinas Komunikasi dan Informatika
+Lembaga kajian	Institut Teknologi Bandung 2025
+
+16. Tahun kajian	2025
+Nama kajian	Indeks Pelayanan Publik
+Urusan	Penelitian dan pengembangan
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Fakultas Ilmu Adminstrasi Universitas Brawijaya 2025
+
+17. Tahun kajian	2025
+Nama kajian	Indeks Kepuasaan Masyarakat
+Urusan	Penelitian dan pengembangan
+OPD	Bagian Organisasi
+Lembaga kajian	Fakultas Ilmu Adminstrasi Universitas Brawijaya 2025
+
+18. Tahun kajian	2025
+Nama kajian	Indeks Profesionalitas ASN
+Urusan	Penelitian dan pengembangan
+OPD	Bagian Organisasi
+Lembaga kajian	Fakultas Ilmu Adminstrasi Universitas Brawijaya 2025
+
+19. Tahun kajian	2025
+Nama kajian	Grand Design Pembangunan Pendidikan Kabupaten Mimika Tahun 2025-2045
+Urusan	Pendidikan
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Universitas Cenderawasih
+
+20. Tahun kajian	2025
+Nama kajian	Studi Kelayakan Pembentukan Daerah Otonom Baru (DOB) Kota Timika
+Urusan	Pemberdayaan masyarakat dan desa
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Lembaga Penelitian Universitas Papua 2025
+
+21. Tahun kajian	2025
+Nama kajian	Kajian Potensi Kelayakan Pengembangan Budidaya Perikanan Darat di Kabupaten Mimika
+Urusan	Kelautan dan perikanan
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Fakultas Perikanan dan Ilmu Kelautan Universitas Papua
+
+22. Tahun kajian	2024
+Nama kajian	Roadmap Penguatan Sistem Inovasi Daerah (SIDA) Kabupaten Mimika
+Urusan	Penelitian dan pengembangan
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Lembaga Asistensi Pemerintahan Dalam Negeri 2024
+
+23. Tahun kajian	2024
+Nama kajian	Operasional Pengelolaan Keuangan Kampung di Kabupaten Mimika Tahun 2024
+Urusan	Pemberdayaan masyarakat dan desa
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Universitas Cenderawasih 2024
+
+24. Tahun kajian	2024
+Nama kajian	Monitoring dan Evaluasi Kemanfaatan Pengelolaan keuangan Desa Di Kabupaten Mimika
+Urusan	Pemberdayaan masyarakat dan desa
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Universitas Cenderawasih 2024
+
+25. Tahun kajian	2024
+Nama kajian	Invesment Project Ready To Offer
+Urusan	Penanaman modal
+OPD	Dinas Penanaman Modal dan Perijinan Terpadu Satu Pintu
+Lembaga kajian	Dinas Penanaman Modal dan Perijinan Terpatu Satu Pintu 2024
+
+26. Tahun kajian	2024
+Nama kajian	Penelitian dan Pengembangan Koperasi dan Usaha Kecil Menengah di Kabupaten Mimika
+Urusan	Koperasi usaha kecil dan menengah
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Sekolah Tinggi Ilmu Ekonomi Jambatan Bulan 2024
+
+27. Tahun kajian	2024
+Nama kajian	Inventaris Emisi Gas Rumah Kaca (IGRK) Kabupaten Mimika 2024
+Urusan	Lingkungan hidup
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Universitas Sains dan Teknologi Jayapura 2024
+
+28. Tahun kajian	2024
+Nama kajian	Naskah Akademik dan Rancangan Peraturan Daerah Kabupaten Mimika Tentang Penyelenggaraan Administrasi Kependudukan
+Urusan	Kependudukan dan pencatatan sipil
+OPD	Dinas Kependudukan dan Pencatatan Sipil
+Lembaga kajian	Dinas Kependudukan dan Pencatatan Sipil 2024
+
+29. Tahun kajian	2024
+Nama kajian	Studi Kelayakan Pembentukan Daerah Otonom Baru Kabupaten Mimika Barat
+Urusan	Pemberdayaan masyarakat dan desa
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Lembaga Penelitian Universitas Papua 2024
+
+30. Tahun kajian	2024
+Nama kajian	Studi Kelayakan Pembentukan Daerah Otonom Baru Kabupaten Mimika Barat
+Urusan	Pemberdayaan masyarakat dan desa
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Lembaga Penelitian Universitas Papua 2024
+
+31. Tahun kajian	2024
+Nama kajian	Studi Kelayakan Pembentukan Daerah Otonom Baru Kabupaten Mimika Timur
+Urusan	Pemberdayaan masyarakat dan desa
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Lembaga Penelitian Universitas Papua 2024
+
+32. Tahun kajian	2024
+Nama kajian	Kajian Potensi Sumber Daya Perikanan Wilayah Pesisir Kabupaten Mimika
+Urusan	Kelautan dan perikanan
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	LPPM Universitas Papua
+
+33. Tahun kajian	2023
+Nama kajian	Survei Kajian Kesesuaian Lahan Untuk Pengembangan Kopi Robusta di Kabupaten Mimika
+Urusan	Penelitian dan pengembangan
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Lembaga Penelitian Universitas Papua 2023
+
+34. Tahun kajian	2023
+Nama kajian	Evaluasi Pengelolaan Dan Kemanfaatan Keuangan Desa/Kampung Kabupaten Mimika Tahun 2023
+Urusan	Pemberdayaan masyarakat dan desa
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Universitas Cenderawasih 2023
+
+35. Tahun kajian	2023
+Nama kajian	Penyusunan Dokumen Penelitian Dan Pengembangan Sumber Daya Energi dan Mineral (Survey Tinjau Potensi Mineral Logam)
+Urusan	Penelitian dan pengembangan
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Universitas Bosowa 2023
+
+36. Tahun kajian	2023
+Nama kajian	Masterplan Smart City Kabupaten Mimika
+Urusan	Penelitian dan pengembangan
+OPD	Dinas Komunikasi dan Informatika
+Lembaga kajian	Dinas Komunikasi dan Informatika 2023
+
+37. Tahun kajian	2023
+Nama kajian	Analisis Strategis Smart City Daerah Kabupaten Mimika
+Urusan	Penelitian dan pengembangan
+OPD	Dinas Komunikasi dan Informatika
+Lembaga kajian	Dinas Komunikasi dan Informatika 2023
+
+38. Tahun kajian	2023
+Nama kajian	Arsitektur Sistem Pemerintahan Berbasis Elektronik (SPBE) Kabupaten Mimika
+Urusan	Komunikasi dan informatika
+OPD	Dinas Komunikasi dan Informatika
+Lembaga kajian	Institut Teknologi Bandung 2023
+
+39. Tahun kajian	2023
+Nama kajian	Executif Summary Masterplan Smart City Kabupaten Mimika
+Urusan	Pekerjaan umum dan penataan ruang
+OPD	Dinas Komunikasi dan Informatika
+Lembaga kajian	Institut Teknologi Bandung 2023
+
+40. Tahun kajian	2023
+Nama kajian	Kajian Kawasan Industri Kabupaten Mimika
+Urusan	Perindustrian
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	LPPM
+
+41. Tahun kajian	2022
+Nama kajian	Riset Kesehatan Dasar Mimika 2022
+Urusan	Kesehatan
+OPD	Dinas Kesehatan
+Lembaga kajian	Yayasan Pusat Inovasi Kesehatan (PIKAT) dan Fakultas Kedokteran Universitas Udayana
+
+42. Tahun kajian	2022
+Nama kajian	Kajian Rencana Induk (Masterplan) Pemanfaatan Tailing
+Urusan	Pekerjaan umum dan penataan ruang
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Lembaga Penelitian Universitas Papua 2022
+
+43. Tahun kajian	2020
+Nama kajian	Penyusunan Masterplan Penanggulangan Kemiskinan Kabupaten Mimika Tahun 2020
+Urusan	Ketentraman dan ketertiban umum serta perlindungan masyarakat
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Badan Perencanaan Pembangunan Daerah 2020
+
+44. Tahun kajian	2020
+Nama kajian	Perencanaan Profil Pengembangan Ekonomi Kreatif Daerah
+Urusan	Penelitian dan pengembangan
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Badan Perencanaan Pembangunan Daerah 2020
+
+45. Tahun kajian	2020
+Nama kajian	Rencana Induk Pembangunan Kepariwisataan Daerah (RIPPARDA) Kabupaten Mimika Tahun 2020-2035
+Urusan	Pariwisata
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Badan Perencanaan Pembangunan Daerah 2020
+
+46. Tahun kajian	2020
+Nama kajian	Rencana Induk Pembangunan Kepariwisataan Daerah Kabupaten Mimika Tahun 2020-2035
+Urusan	Pariwisata
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Badan Perencanaan Pembangunan Daerah 2020
+
+47. Tahun kajian	2018
+Nama kajian	Penyusunan Masterplan Kawasan Industri Kawasan Industri Pangan
+Urusan	Penelitian dan pengembangan
+OPD	Badan Perencanaan Pembangunan Daerah
+Lembaga kajian	Badan Perencanaan Pembangunan Daerah 2018
+
