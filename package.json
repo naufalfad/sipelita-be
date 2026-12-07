@@ -10,7 +10,7 @@
     "db:studio": "prisma studio",
     "seed": "node prisma/seed.js",
     "seed:archives": "node prisma/seed-archives.js",
-    "db:reset": "prisma db push --force-reset && node prisma/seed.js"
+    "db:reset": "prisma db push --force-reset && node prisma/seed.js && node prisma/seed-archives.js"
   },
   "keywords": [
     "sipelita",
